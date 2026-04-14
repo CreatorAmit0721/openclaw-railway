@@ -1,0 +1,24 @@
+{
+  "name": "openclaw-railway",
+  "version": "1.0.0",
+  "description": "OpenClaw deployed on Railway.app",
+  "main": "index.js",
+  "scripts": {
+    "start": "openclaw gateway start",
+    "build": "echo 'Build complete'"
+  },
+  "keywords": [
+    "openclaw",
+    "ai",
+    "telegram",
+    "railway"
+  ],
+  "author": "CreatorAmit0721",
+  "license": "MIT",
+  "dependencies": {
+    "openclaw": "latest"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
